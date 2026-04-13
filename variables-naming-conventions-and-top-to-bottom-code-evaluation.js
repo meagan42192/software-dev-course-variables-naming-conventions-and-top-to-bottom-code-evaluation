@@ -24,9 +24,9 @@ Things to reflect on:
   
 */
 
-let a = "Alice";
-let b = 5;
-let c = 20;
-let d = a + " bought " + b + " items for $" + c + ".";
+let firstName = "Alice";
+let numOfItemsBought = 5;
+let amountSpent = 20;
+let alicePurchase = firstName + " bought " + numOfItemsBought + " items for $" + amountSpent + ".";
 
-console.log(d);
+console.log(alicePurchase);
