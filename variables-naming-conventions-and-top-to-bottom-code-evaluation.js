@@ -27,6 +27,8 @@ Things to reflect on:
 let firstName = "Alice";
 let numOfItemsBought = 5;
 let amountSpent = 20;
-let alicePurchase = firstName + " bought " + numOfItemsBought + " items for $" + amountSpent + ".";
+let typeOfItem = "clothing";
+let tax = 2.50;
+let alicePurchase = firstName + " bought " + numOfItemsBought + " " + typeOfItem + " items for $" + amountSpent + tax + ".";
 
 console.log(alicePurchase);
